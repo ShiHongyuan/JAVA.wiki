@@ -4,6 +4,6 @@
 3. int[] y= new int[]{1,2,3,4,5};
 
 ## 初始值
-String的初始值是null
+String的初始值是null  
 int的初始值是0
 
